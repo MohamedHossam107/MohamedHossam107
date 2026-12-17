@@ -18,7 +18,29 @@ Final-year Computer Engineering student at Istanbul Beykent University, passiona
 - 🌍 Interested in remote opportunities with international engineering teams.
 
 ---
+## 📱 Team Project — ROTA (Flutter)
 
+**Role: UI/UX & Design Lead (Developer 2)**
+
+Collaborated with a six-developer team to build ROTA, an offline-first Flutter application for university students to manage lecture notes, perform on-device OCR, and review OCR corrections.
+
+### My Contributions
+- Designed the app's Material 3 design system.
+- Developed reusable UI components and shared widgets.
+- Built presentation widgets for Authentication and Home.
+- Created UI widgets for Courses and Profile.
+- Implemented interface components for OCR Upload and Objections.
+- Improved responsive layouts and accessibility.
+
+**Technologies:** Flutter, Dart, Material 3
+
+**Team Repository:** [ROTA App](https://github.com/shahddmohamed234/Rota-App)
+
+**My Contributions:** [View My Merged Pull Requests](https://github.com/shahddmohamed234/Rota-App/pulls?q=is%3Apr+is%3Amerged+author%3AMohamedHossam107)
+
+*Collaborative university project maintained by the original development team.*
+
+---
 ## 🚀 Featured Projects
 
 | Project | Source Code | Live Demo |
